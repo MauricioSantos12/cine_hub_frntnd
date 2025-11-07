@@ -1,7 +1,7 @@
 import { Button, Container, Heading, Stack, Text } from "@chakra-ui/react";
-import UniIcon from "../utils/UniIcon";
-import Card from "../components/Card";
 import { useNavigate } from "react-router-dom";
+import Card from "../components/Card";
+import UniIcon from "../utils/UniIcon";
 
 function App() {
     const navigate = useNavigate();
@@ -23,7 +23,7 @@ function App() {
         }
     ]
     return (
-        <Container maxW={"container.lg"}>
+        <Container maxW={"container.xl"}>
             <Stack flexDir={'column'} justifyContent={'center'} alignItems={'center'} w={'100%'} gap={12}>
                 <Button color={'#f5c73d'} bgColor={'#f5c73d1a'} borderColor={'#f5c73d'} borderRadius={8}
                     fontSize={'2xl'}
@@ -39,8 +39,8 @@ function App() {
                     Welcome to CineHub</Button>
                 <Heading fontSize={{ base: '2rem', md: '5rem' }} color={"white"} display={'flex'} flexDir={'column'} justifyContent={'center'} alignItems={'center'}
                 >Your Gateway to
-                    <Text color='#f5c73d'> Cinematic Excellence</Text></Heading>
-                <Text color={'#c2b8a3'} fontSize={'2xl'} textAlign={'left'}>Discover, explore, and immerse yourself in a world of incredible movies. From timeless classics to the latest blockbusters, find your next favorite film.</Text>
+                    <Text color='#f5c73d' > Cinematic Excellence</Text></Heading>
+                <Text color={'#c2b8a3'} fontSize={'2xl'} textAlign={'left'} maxW={800} margin={'0 auto'}>Discover, explore, and immerse yourself in a world of incredible movies. From timeless classics to the latest blockbusters, find your next favorite film.</Text>
                 <Stack flexDir={{ base: 'column', md: 'row' }} justifyContent={'center'} alignItems={'center'} gap={6}>
                     <Button color={'#0f131a'} bgColor={'#f5c73d'} p={8} borderRadius={8}
                         fontSize={'2xl'}
@@ -64,7 +64,7 @@ function App() {
 
                 </Stack>
 
-                <Stack flexDir={'row'} flexWrap={'wrap'} justifyContent={'center'} alignItems={'stretch'} gap={6}>
+                <Stack flexDir={'row'} flexWrap={'wrap'} justifyContent={'center'} alignItems={'stretch'} gap={3}>
                     {
                         cards.map((card, i) => {
                             return (

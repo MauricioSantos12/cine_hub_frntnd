@@ -4,7 +4,7 @@ import UniIcon from '../utils/UniIcon'
 
 const Card = ({ icon, title, text, i }) => {
     return (
-        <Stack flexDir={'column'} justifyContent={'center'} alignItems={'center'} w={'100%'} gap={6} p={6} borderRadius={12} bgColor={'#181d25'} border={'1px solid #272c35'} boxShadow={'lg'}
+        <Stack flexDir={'column'} justifyContent={'center'} alignItems={'center'} maxW={{ base: '100%', md: '400px' }} w={'100%'} gap={6} p={6} borderRadius={12} bgColor={'#181d25'} border={'1px solid #272c35'} boxShadow={'lg'}
             _hover={{
                 borderColor: '#f5c73de6',
                 transition: 'all 0.2s ease-in-out'
